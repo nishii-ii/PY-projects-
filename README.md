@@ -68,7 +68,11 @@ Made inheritance program of animals using class variable and constructor.
 Using class objects, finding average gpa of students in class. 
 
 ### Fetching student's information
-taking input and displaying student's information. 
+Taking input and displaying student's information. 
+
+### Electricity bill
+Per unit price,  displaying electricity bill . 
+
 
 
 
