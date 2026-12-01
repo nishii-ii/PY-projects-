@@ -67,5 +67,8 @@ Made inheritance program of animals using class variable and constructor.
 ### GPA projects 
 Using class objects, finding average gpa of students in class. 
 
+### Fetching student's information
+taking input and displaying student's information. 
+
 
 
