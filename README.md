@@ -73,6 +73,10 @@ Taking input and displaying student's information.
 ### Electricity bill
 Per unit price,  displaying electricity bill . 
 
+### Product bill 
+Generating product's bill according to price and quantity.
+
+
 
 
 
