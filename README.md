@@ -76,6 +76,9 @@ Per unit price,  displaying electricity bill .
 ### Product bill 
 Generating product's bill according to price and quantity.
 
+### Salary statement
+Taking input from user and generating the gross salary.
+
 
 
 
