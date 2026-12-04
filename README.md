@@ -79,6 +79,8 @@ Generating product's bill according to price and quantity.
 ### Salary statement
 Taking input from user and generating the gross salary.
 
+### Food Bill 
+Generating food bill using user's input. 
 
 
 
