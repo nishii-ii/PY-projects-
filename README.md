@@ -82,6 +82,10 @@ Taking input from user and generating the gross salary.
 ### Food Bill 
 Generating food bill using user's input. 
 
+### Time conversion 
+Taking input in seconds and converting into hour and min and sec .
+
+
 
 
 
