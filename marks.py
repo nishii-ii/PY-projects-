@@ -1,0 +1,23 @@
+name = input('Enter student name: ') 
+m1 = float(input('Enter marks in subject 1: ')) 
+m2 = float(input('Enter marks in subject 2: ')) 
+m3 = float(input('Enter marks in subject 3: ')) 
+m4 = float(input('Enter marks in subject 4: ')) 
+m5 = float(input('Enter marks in subject 5: ')) 
+total = m1 + m2 + m3 + m4 + m5 
+average = total / 5 
+percentage = (total / 500) * 100 
+print() 
+print('========== MARKSHEET ==========') 
+print('Student Name :', name) 
+print('-------------------------------') 
+print(f'Subject 1 : {m1}') 
+print(f'Subject 2 : {m2}') 
+print(f'Subject 3 : {m3}') 
+print(f'Subject 4 : {m4}') 
+print(f'Subject 5 : {m5}') 
+print('-------------------------------') 
+print(f'Total Marks : {total} / 500') 
+print(f'Average     : {average:.2f}') 
+print(f'Percentage  : {percentage:.2f} %') 
+print('===============================')
