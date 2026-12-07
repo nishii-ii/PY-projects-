@@ -86,7 +86,10 @@ Generating food bill using user's input.
 Taking input in seconds and converting into hour and min and sec .
 
 ### Marksheet
-Generating student's marks and percent of all subjects. 
+Generating student's marks and percent of all subjects.
+
+### Mail
+Checks if email have domain name, @ , .com/.in in user's email . 
 
 
 
