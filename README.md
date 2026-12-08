@@ -91,6 +91,8 @@ Generating student's marks and percent of all subjects.
 ### Mail
 Checks if email have domain name, @ , .com/.in in user's email . 
 
+### Password Verifier 
+Checks if the user entered correct password with all basic necessities required.  
 
 
 
