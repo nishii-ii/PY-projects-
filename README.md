@@ -83,16 +83,16 @@ Taking input from user and generating the gross salary.
 Generating food bill using user's input. 
 
 ### Time conversion 
-Taking input in seconds and converting into hour and min and sec .
+Taking input in seconds and converting into hour and min and sec.
 
 ### Marksheet
 Generating student's marks and percent of all subjects.
 
 ### Mail
-Checks if email have domain name, @ , .com/.in in user's email . 
+Checks if email have domain name, @ , .com/.in in user's email. 
 
 ### Password Verifier 
-Checks if the user entered correct password with all basic necessities required.  
+Checks if the user entered correct password with all basic necessities required.
 
 
 
