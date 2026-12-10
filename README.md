@@ -94,5 +94,8 @@ Checks if email have domain name, @ , .com/.in in user's email.
 ### Password Verifier 
 Checks if the user entered correct password with all basic necessities required.
 
+### Username Generator  
+Takes users input and generate a unique username from it. 
+
 
 
