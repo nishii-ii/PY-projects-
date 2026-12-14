@@ -97,5 +97,7 @@ Checks if the user entered correct password with all basic necessities required.
 ### Username Generator  
 Takes users input and generate a unique username from it. 
 
+### Text message verifier 
+Takes user's input and verifies it , and tells its total no of character , words, spaces, vowels or digits.
 
 
