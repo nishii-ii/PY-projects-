@@ -100,4 +100,7 @@ Takes users input and generate a unique username from it.
 ### Text message verifier 
 Takes user's input and verifies it , and tells its total no of character , words, spaces, vowels or digits.
 
+### College ID card generator
+Takes student's input and generates College ID card. 
+
 
